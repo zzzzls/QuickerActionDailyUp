@@ -68,3 +68,25 @@ CeaBox,https://getquicker.net/Sharedaction?code=77cdb73e-07de-4705-d8d0-08da0c38
 重开,https://getquicker.net/Sharedaction?code=347689f7-7bab-42b7-1b75-08da8ae0e8b9,记录资源管理器窗口历史，重新打开最近关闭的文件夹窗口。,通用,Cea,https://getquicker.net/User/113342/Cea,8 KB,2022-08-31 23:21,50,「重开」改用轻量启动方式，减小动作体积。保留直接重开文件夹、显示历史列表和管理记录等用法。,2026-12-31
 超级菜单,https://getquicker.net/Sharedaction?code=a9c8d61e-dbab-4d5a-991f-08da410f3c1c,以菜单集中调用常用功能、收藏内容和自定义条目。,通用,Cea,https://getquicker.net/User/113342/Cea,3.9 KB,2022-05-29 21:42,126,「超级菜单」改用轻量启动方式，减小动作体积。仍可打开上次使用的菜单分类。,2026-12-31
 PS极字重,https://getquicker.net/Sharedaction?code=e16ee2ae-bca4-4973-0968-08dbd6a53889,可通过传参，对字体家族进行粗细调整,Adobe Photoshop,北京林或西,https://getquicker.net/User/207095/%E5%8C%97%E4%BA%AC%E6%9E%97%E6%88%96%E8%A5%BF,82.5 KB,2023-10-27 18:31,12,2026年12月30日,2026-12-31
+自动旋转,https://getquicker.net/Sharedaction?code=b823e4f3-3d2b-4f57-1eb4-08df660913b0,相机拍摄的照片自动旋转固化,通用,Poto,https://getquicker.net/User/137838/Poto,20.3 KB,2026-12-31 01:12,1,,2026-12-31
+文件（夹）操作,https://getquicker.net/Sharedaction?code=7d16e2da-ae02-4fb2-b674-9dc5796064e5,选中或不选中文件/文件夹时的一些便捷操作,通用,xuan.zl,https://getquicker.net/User/215149/xuan.zl,46.8 KB,2026-11-21 14:45,4,增加了复制路径后的几种格式选择,2026-12-31
+Quick随手连,https://getquicker.net/Sharedaction?code=7d9b0bf8-8363-4261-122c-08df146c665c,手机启动动作，控制电脑，分享直传，消息通知,通用,星染浅夏,https://getquicker.net/User/1295122/%E6%98%9F%E6%9F%93%E6%B5%85%E5%A4%8F,134.8 KB,2026-09-17 22:45,41,1.0 2.0程序不完整,2026-12-31
+青屿文件管理器,https://getquicker.net/Sharedaction?code=8203df46-3205-4466-a393-944edd208461,开源双栏文件管理器。后台统计文件夹大小，支持本机搜索、空格预览、压缩解压和桌面组件。同一 Windows 用户会话中的本机程序可查询目录和选区。,通用,困困君,https://getquicker.net/User/743590/%E5%9B%B0%E5%9B%B0%E5%90%9B,39.1 KB,2026-12-09 11:59,73,"青屿文件管理器 FileSkiff 2.0.0-preview.155
+• 文件选择器改为紧凑右栏，优先显示固定文件夹。Windows 快速访问默认双向同步。
+• 允许多选的 Chrome 文件框可从暂存、最近下载和不同目录分批添加，Alt+A 加入，Alt+B 核对，一次提交。
+• 新手向导可分别开启文件夹直开和文件选择器。启用直开需要管理员授权。
+• 首次下载约 29.86 MiB，自动测速选源、失败换源，校验通过后启动。需要 Quicker 2.3.68 或更高版本。",2026-12-31
+PDF工作台,https://getquicker.net/Sharedaction?code=d3d5fbae-ae4d-4d62-8309-a736bce2c55d,PDF相关功能集合|快捷面板|工作台|交互爽!,通用,艾米屎蛋,https://getquicker.net/User/430864/%E8%89%BE%E7%B1%B3%E5%B1%8E%E8%9B%8B,129.9 KB,2026-10-26 11:31,28,"1. 预览缩放
+Ctrl + 滚轮或底部滑块调整缩略图，支持 50%～500%。
+自动重新排列，保留多选状态。
+双击打开的单页预览也支持缩放。
+2. 提取后移除
+新增「☐ 提取后移除选中页」，默认不勾选。提取成功后才移除，支持撤销。
+
+3. 跨文件拖动
+拖到左侧空白处：显示虚线框，松开进入命名状态，默认「新文档1、2、3…」，按 Enter 保存到源文件所在目录。
+拖到其他文件名：稍作停留自动切换右侧页面，保持左键按住，拖到指定位置松开即可插入。
+默认移动，按住 Ctrl 复制，支持跨文档联动撤销和重做。
+为避免清空源文档，全选拖动时自动按复制处理。已有文件的移动只修改草稿，不直接覆盖原文件。",2026-12-31
+Unicode字符百科,https://getquicker.net/Sharedaction?code=cc2d970a-f0b0-46fe-7fe1-08da66cce8dc,在 [Unicode 字符百科] (symbl.cc) 上查询选中字符的信息,通用,星雨透,https://getquicker.net/User/455817/%E6%98%9F%E9%9B%A8%E9%80%8F,4 KB,2022-07-16 10:04,3,优化逻辑，直接跳转对应页面。,2026-12-31
+批量重命名文件,https://getquicker.net/Sharedaction?code=f0e28932-f0dc-48e9-a905-eb5b61c3dccf,批量重命名选中的文件：添加与补齐、替换、删除与保留、自动编号、移动、字母大小写、文件名对照表更名。,通用,xxdbw,https://getquicker.net/User/355986/xxdbw,163.3 KB,2026-12-22 13:44,4,执行前同时显示每个文件所在的目录，便于区分不同目录下的同名文件。,2026-12-31
