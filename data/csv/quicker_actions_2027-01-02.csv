@@ -4,3 +4,8 @@
 多平台截图翻译,https://getquicker.net/Sharedaction?code=f21821d6-edfa-4bf4-ecdd-08df67ab95d7,,通用,ETRC,https://getquicker.net/User/708081/ETRC,235.6 KB,2027-01-01 16:47,3,新增前端显示窗口置顶和固定功能,2027-01-02
 取色,https://getquicker.net/Sharedaction?code=de630667-0868-4fd1-a403-733559094662,一款纯本地无网络的取色工具,通用,毛小驴,https://getquicker.net/User/100797/%E6%AF%9B%E5%B0%8F%E9%A9%B4,437.2 KB,2026-12-29 13:06,20,"1. 修复个别输入法候选框被遮挡的bug；
 2. 中国传统色中添加605个颜色，总量达到920色。",2027-01-02
+取色,https://getquicker.net/Sharedaction?code=de630667-0868-4fd1-a403-733559094662,一款纯本地无网络的取色工具,通用,毛小驴,https://getquicker.net/User/100797/%E6%AF%9B%E5%B0%8F%E9%A9%B4,439.8 KB,2026-12-29 13:06,22,"1. 优化搜索繁体适配问题；
+2. 优化颜色收藏页色块排列效果。",2027-01-02
+本地OCR识别,https://getquicker.net/Sharedaction?code=bb47b444-0624-40dd-b422-d7b2e5530afd,截图选区后用本地小模型（RapidOCR / PP-OCR ONNX）离线识别文字，结果自动复制到剪贴板，提示条显示识别内容与耗时。常驻识别服务预热后单次约 0.3 秒，不联网。需要本机有 Python 3.9+ 与 rapidocr_onnxruntime、pillow，动作右键菜单「安装/修复识别依赖」可一键安装。,通用,度HY,https://getquicker.net/User/226495/%E5%BA%A6HY,39.8 KB,2026-11-25 09:24,2,"1. 首次运行自动准备识别环境：优先复用本机 Python 3.9+（64 位），没有则自动下载便携版 Python 3.12 并由国内镜像自动安装 rapidocr_onnxruntime、pillow，无需预先安装任何东西。
+2. 配置过程显示带百分比的进度条与实时状态（下载大小、正在获取的依赖包、已用时），可随时取消。
+3. 恢复/安装后自动启动识别服务并预热，识别方式与速度不变；右键「安装/修复识别依赖」改为走同一自动检测修复流程。",2027-01-02
